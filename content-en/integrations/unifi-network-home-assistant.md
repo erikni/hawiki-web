@@ -1,5 +1,6 @@
 ---
 title: 'UniFi Network in Home Assistant: clients, VLANs, and presence'
+integrationName: 'UniFi Network'
 seoTitle: 'UniFi Network and Home Assistant: local monitoring and automation'
 description: 'A practical guide to connecting UniFi Network with Home Assistant: local account, permissions, clients, APs, VLANs, and presence detection.'
 cas: 18 minutes read

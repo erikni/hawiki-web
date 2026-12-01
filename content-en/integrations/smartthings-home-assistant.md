@@ -1,5 +1,6 @@
 ---
 title: "SmartThings and Home Assistant: A Step-by-Step Connection Guide"
+integrationName: "SmartThings"
 description: "How to connect SmartThings to Home Assistant, what works with Samsung TVs, and what to watch out for regarding the cloud, permissions, and VLANs."
 obrazek: "/assets/images/smartthings-home-assistant.png"
 obrazek_alt: "Illustration of a smart home connected to Home Assistant via the internet cloud."

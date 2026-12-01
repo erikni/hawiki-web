@@ -1,5 +1,6 @@
 ---
 title: "UniFi Network v Home Assistantu: klienti, VLAN a přítomnost"
+integrationName: "UniFi Network"
 seoTitle: "UniFi Network a Home Assistant: lokální monitoring a automatizace"
 description: "Praktický český návod na propojení UniFi Network s Home Assistantem: místní účet, oprávnění, klienti, AP, VLAN a detekce přítomnosti."
 cas: "18 minut čtení"

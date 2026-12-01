@@ -156,7 +156,7 @@ def render_language_alternates(translation_key: str | None) -> tuple[str, str]:
     return "\n".join(links), visible
 
 
-def render_cards(pages: list[dict[str, str]]) -> str:
+def render_cards(pages: list[dict[str, str]], title_field: str = "title") -> str:
     """Render linked article cards from their display metadata."""
     cards = [
         render_template(
@@ -164,7 +164,7 @@ def render_cards(pages: list[dict[str, str]]) -> str:
             slug=html.escape(page["slug"]),
             difficulty=html.escape(page["obtiznost"]),
             duration=html.escape(page["cas"]),
-            title=html.escape(page["title"]),
+            title=html.escape(page.get(title_field, page["title"])),
             description=html.escape(page["description"]),
         )
         for page in pages
@@ -588,7 +588,18 @@ def write_hubs(pages: list) -> None:
         route = path.parent.relative_to(CONTENT_DIRECTORY).as_posix()
         content = markdown.markdown(source, extensions=["tables"])
         topic = SEO["topics"].get(route)
-        if topic:
+        integration_pages = [
+            page for page in pages if page.get("integrationName")
+        ] if route in ("integrace", "integrations") else []
+        if integration_pages:
+            content += (
+                '<h2>' + html.escape(LOCALE["sectionArticlesHeading"]) + '</h2>'
+                + render_cards(
+                    sorted(integration_pages, key=lambda page: page["integrationName"]),
+                    title_field="integrationName",
+                )
+            )
+        elif topic:
             by_slug = {page["slug"]: page for page in pages}
             for slug in [topic["start"], *topic["articles"], *topic["help"]]:
                 if slug not in by_slug:

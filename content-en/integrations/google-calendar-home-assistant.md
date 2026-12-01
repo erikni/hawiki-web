@@ -1,5 +1,6 @@
 ---
 title: 'Google Calendar in Home Assistant: OAuth, multiple calendars, and notifications'
+integrationName: 'Google Calendar'
 seoTitle: 'Google Calendar and Home Assistant: OAuth and automation'
 description: 'A practical guide to Google Calendar in Home Assistant: OAuth, multiple calendars, 15-minute event notifications, and troubleshooting.'
 cas: 15 minutes read

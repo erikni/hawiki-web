@@ -1,5 +1,6 @@
 ---
 title: "MQTT in Home Assistant: Mosquitto, Devices, and Automations"
+integrationName: "MQTT"
 seoTitle: "MQTT and Home Assistant: A Practical Setup Guide"
 description: "How to securely run the Mosquitto MQTT broker, connect devices, use discovery, and create two practical automations."
 obrazek: "/assets/images/mqtt-home-assistant.png"

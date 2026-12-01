@@ -1,5 +1,6 @@
 ---
 title: "MQTT v Home Assistantu: Mosquitto, zařízení a automatizace"
+integrationName: "MQTT"
 seoTitle: "MQTT a Home Assistant: praktický průvodce nastavením"
 description: "Jak bezpečně zprovoznit MQTT broker Mosquitto, připojit zařízení, použít discovery a vytvořit dvě praktické automatizace."
 obrazek: "/assets/images/mqtt-home-assistant.png"

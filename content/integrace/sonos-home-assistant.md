@@ -1,5 +1,6 @@
 ---
 title: "Sonos v Home Assistantu: instalace, multiroom a hlasová oznámení"
+integrationName: "Sonos"
 seoTitle: "Sonos a Home Assistant: instalace, multiroom a TTS"
 description: "Praktický český návod na integraci Sonos s Home Assistantem: přidání reproduktorů, síť, skupiny, TTS oznámení a obnovení přehrávání."
 cas: "12 minut čtení"

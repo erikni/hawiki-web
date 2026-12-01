@@ -1,5 +1,6 @@
 ---
 title: "Google Kalendář v Home Assistantu: OAuth, více kalendářů a upozornění"
+integrationName: "Google Kalendář"
 seoTitle: "Google Kalendář a Home Assistant: OAuth a automatizace"
 description: "Praktický český návod na Google Kalendář v Home Assistantu: OAuth, více kalendářů, upozornění 15 minut před událostí a řešení chyb."
 cas: "15 minut čtení"

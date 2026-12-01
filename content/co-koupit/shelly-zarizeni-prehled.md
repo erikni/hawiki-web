@@ -1,5 +1,6 @@
 ---
 title: "Zařízení Shelly pro Home Assistant: co vybrat do domácnosti"
+integrationName: "Shelly"
 description: "Přehled Shelly vypínačů, senzorů, světel, kamer, zásuvek a měřičů elektřiny a jejich připojení k Home Assistant."
 cas: "6 minut čtení"
 obtiznost: "Snadné"

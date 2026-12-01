@@ -1,5 +1,6 @@
 ---
 title: "Shelly Devices for Home Assistant: What to Choose for Your Home"
+integrationName: "Shelly"
 description: "An overview of Shelly switches, sensors, lights, cameras, sockets, and electricity meters and how they connect to Home Assistant."
 cas: "6 minutes' read"
 obtiznost: "Easy"

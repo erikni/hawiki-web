@@ -1,5 +1,6 @@
 ---
 title: "SmartThings a Home Assistant: propojení krok za krokem"
+integrationName: "SmartThings"
 description: "Jak připojit SmartThings k Home Assistantu, co funguje se Samsung TV a na co dát pozor u cloudu, oprávnění a VLAN."
 obrazek: "/assets/images/smartthings-home-assistant.png"
 obrazek_alt: "Ilustrace chytré domácnosti propojené s Home Assistantem přes internetový cloud."

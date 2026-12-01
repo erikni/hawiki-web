@@ -1,5 +1,6 @@
 ---
 title: 'Bluetooth in Home Assistant: adapters, proxies, and better range'
+integrationName: 'Bluetooth'
 seoTitle: 'Bluetooth and Home Assistant: adapters, proxies, and diagnostics'
 description: 'A practical Czech guide to Bluetooth in Home Assistant: selecting an adapter, remote ESPHome proxies, range, active connections, and resolving outages.'
 cas: 17 minutes' read

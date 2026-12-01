@@ -1,5 +1,6 @@
 ---
 title: 'Sonos in Home Assistant: Installation, Multiroom, and Voice Announcements'
+integrationName: 'Sonos'
 seoTitle: 'Sonos and Home Assistant: Installation, Multiroom, and TTS'
 description: 'A practical Czech guide to integrating Sonos with Home Assistant: adding speakers, networks, groups, TTS announcements, and resuming playback.'
 cas: 12 minutes read

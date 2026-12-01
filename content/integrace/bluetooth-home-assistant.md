@@ -1,5 +1,6 @@
 ---
 title: "Bluetooth v Home Assistantu: adaptéry, proxy a lepší dosah"
+integrationName: "Bluetooth"
 seoTitle: "Bluetooth a Home Assistant: adaptéry, proxy a diagnostika"
 description: "Praktický český návod na Bluetooth v Home Assistantu: výběr adaptéru, vzdálené ESPHome proxy, dosah, aktivní spojení a řešení výpadků."
 cas: "17 minut čtení"
