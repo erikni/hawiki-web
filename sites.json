@@ -37,6 +37,7 @@
     "staticDirectory": "static-en",
     "seoFile": "seo.en.json",
     "homeTranslationKey": "home",
+    "headerExcludedSections": ["everyday-needs", "more-options", "integrations", "zigbee", "automations", "about"],
     "sections": {
       "getting-started": ["Getting started", "Your first steps towards a more helpful home."],
       "everyday-needs": ["Everyday needs", "Choose a useful improvement for daily life."],

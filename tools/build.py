@@ -265,9 +265,12 @@ def write_page(route: str, title: str, description: str, body: str,
     canonical_url = SITE["url"].rstrip("/") + "/"
     if route:
         canonical_url += route + "/"
+    header_excluded_sections = set(SITE.get(
+        "headerExcludedSections", ["dalsi-moznosti", "co-chci-usnadnit"]
+    ))
     navigation = "".join(
         f'<a href="/{key}/">{html.escape(section[0])}</a>'
-        for key, section in SECTIONS.items() if key not in {"dalsi-moznosti", "co-chci-usnadnit"}
+        for key, section in SECTIONS.items() if key not in header_excluded_sections
     )
     open_graph, structured_data = page_metadata(
         route, title, description, article, options.get("breadcrumb_title"))
