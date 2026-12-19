@@ -14,6 +14,8 @@ temata:
   - "RS-232"
   - "PoE"
   - "hardware"
+  - "Bluetooth"
+  - "Wi-Fi"
 translationKey: "buying-guide.home-assistant-connect-aux-2"
 ---
 

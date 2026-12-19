@@ -10,6 +10,7 @@ temata:
   - Assist
   - hlasové ovládání
   - hardware
+  - Wi-Fi
 translationKey: "buying-guide.home-assistant-voice-preview-edition"
 ---
 

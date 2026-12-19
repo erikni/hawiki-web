@@ -10,7 +10,7 @@ stav: "Podle dokumentace"
 sourceType: "official-docs"
 obrazek: "/assets/images/tesla-powerwall-home-assistant.png"
 obrazek_alt: "Domácí baterie Powerwall, solární panely a rozvodná síť zobrazené v Home Assistantu"
-temata: ["Tesla Powerwall", "Baterie", "Záložní napájení", "Energy dashboard", "Lokální síť"]
+temata: ["Tesla Powerwall", "Baterie", "Záložní napájení", "Energy dashboard", "Lokální síť", "Wi-Fi"]
 related: ["integrace/tesla-fleet-home-assistant", "integrace/solaredge-home-assistant", "integrace/victron-gx-home-assistant"]
 translationKey: "integrations.tesla-powerwall-home-assistant"
 ---

@@ -12,6 +12,7 @@ obrazek: "/assets/images/bthome-home-assistant.png"
 obrazek_alt: "BTHome senzory vysílající šifrované Bluetooth zprávy přes místní proxy do chytré domácnosti"
 temata:
   - BTHome
+  - Bluetooth
   - Bluetooth Low Energy
   - Shelly BLU
   - Šifrování

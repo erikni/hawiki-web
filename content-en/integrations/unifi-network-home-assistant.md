@@ -16,6 +16,7 @@ temata:
 - Local network
 - VLAN
 - Presence detection
+- Wi-Fi
 related:
 - guides/unifi-access
 - getting-started/devices-entities-and-integrations

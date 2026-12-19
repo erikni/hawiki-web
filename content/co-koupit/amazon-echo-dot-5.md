@@ -10,6 +10,7 @@ temata:
   - Alexa
   - Hlasové ovládání
   - Home Assistant Cloud
+  - Wi-Fi
 translationKey: "buying-guide.amazon-echo-dot-5"
 ---
 

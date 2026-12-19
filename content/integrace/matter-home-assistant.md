@@ -10,7 +10,7 @@ stav: "Podle dokumentace"
 sourceType: "official-docs"
 obrazek: "/assets/images/matter-home-assistant.png"
 obrazek_alt: "Matter zařízení přes Wi-Fi a Thread připojená k místnímu řadiči Home Assistant"
-temata: ["Matter", "Thread", "Multi-admin", "Lokální síť", "Automatizace"]
+temata: ["Matter", "Thread", "Wi-Fi", "Multi-admin", "Lokální síť", "Automatizace"]
 related: ["co-koupit/zigbee-wifi-thread-matter", "co-koupit/home-assistant-connect-zbt-2", "pomoc/zarizeni-nereaguje"]
 translationKey: "integrations.matter-home-assistant"
 ---

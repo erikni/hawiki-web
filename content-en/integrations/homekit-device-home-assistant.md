@@ -10,7 +10,7 @@ stav: "Based on documentation"
 sourceType: "official-docs"
 obrazek: "/assets/images/homekit-device-home-assistant.png"
 obrazek_alt: "HomeKit Device connected to Home Assistant"
-temata: ["HomeKit Device", "Home Assistant", "Integrace", "Soukromí"]
+temata: ["HomeKit Device", "Home Assistant", "Integrace", "Soukromí", "Bluetooth", "Thread"]
 related: ["integrations/matter-home-assistant", "integrations/mqtt-home-assistant", "integrations/home-assistant-cloud-home-assistant"]
 translationKey: "integrations.homekit-device-home-assistant"
 ---

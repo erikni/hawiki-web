@@ -8,6 +8,7 @@ stav: "Podle dokumentace"
 temata:
   - "Chytrá zařízení"
   - "Řešení problémů"
+  - "Wi-Fi"
 translationKey: "help.device-not-responding"
 ---
 

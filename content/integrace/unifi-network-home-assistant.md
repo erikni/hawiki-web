@@ -16,6 +16,7 @@ temata:
   - Lokální síť
   - VLAN
   - Detekce přítomnosti
+  - Wi-Fi
 related:
   - navody/unifi-access
   - zaciname/zarizeni-entita-integrace
