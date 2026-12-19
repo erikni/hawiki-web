@@ -10,7 +10,7 @@ stav: "Based on documentation"
 sourceType: "official-docs"
 obrazek: "/assets/images/bthome-home-assistant.png"
 obrazek_alt: "BTHome sensors sending encrypted Bluetooth messages through a local proxy to a smart home"
-temata: ["BTHome", "Bluetooth Low Energy", "Shelly BLU", "Encryption", "Automation"]
+temata: ["BTHome", "Bluetooth", "Bluetooth Low Energy", "Shelly BLU", "Encryption", "Automation"]
 related: ["integrations/bluetooth-home-assistant", "getting-started/devices-entities-and-integrations", "help/device-not-responding"]
 translationKey: "integrations.bthome-home-assistant"
 ---

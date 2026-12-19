@@ -10,7 +10,7 @@ stav: "Podle dokumentace"
 sourceType: "official-docs"
 obrazek: "/assets/images/esphome-home-assistant.png"
 obrazek_alt: "ESPHome propojená s Home Assistantem"
-temata: ["ESPHome", "Home Assistant", "Integrace", "Soukromí"]
+temata: ["ESPHome", "Home Assistant", "Integrace", "Soukromí", "Bluetooth", "Wi-Fi"]
 related: ["integrace/matter-home-assistant", "integrace/mqtt-home-assistant", "integrace/home-assistant-cloud-home-assistant"]
 translationKey: "integrations.esphome-home-assistant"
 ---

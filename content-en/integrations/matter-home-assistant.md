@@ -10,7 +10,7 @@ stav: "Based on documentation"
 sourceType: "official-docs"
 obrazek: "/assets/images/matter-home-assistant.png"
 obrazek_alt: "Matter devices over Wi-Fi and Thread connected to a local Home Assistant controller"
-temata: ["Matter", "Thread", "Multi-admin", "Local network", "Automation"]
+temata: ["Matter", "Thread", "Wi-Fi", "Multi-admin", "Local network", "Automation"]
 related: ["buying-guide/zigbee-wifi-thread-matter", "buying-guide/home-assistant-connect-zbt-2", "help/device-not-responding"]
 translationKey: "integrations.matter-home-assistant"
 ---

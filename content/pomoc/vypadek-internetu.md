@@ -8,6 +8,8 @@ stav: "Podle dokumentace"
 temata:
   - "Internet"
   - "Lokální ovládání"
+  - "Wi-Fi"
+  - "Matter"
 translationKey: "help.internet-outage"
 ---
 

@@ -13,6 +13,9 @@ temata:
   - Měření spotřeby
   - Chytré zásuvky
   - Kamery
+  - Bluetooth
+  - Wi-Fi
+  - Matter
 translationKey: "buying-guide.shelly-devices-overview"
 ---
 

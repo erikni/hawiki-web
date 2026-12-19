@@ -10,6 +10,7 @@ temata:
   - Assist
   - voice control
   - hardware
+  - Wi-Fi
 translationKey: "buying-guide.home-assistant-voice-preview-edition"
 ---
 

@@ -8,6 +8,7 @@ stav: "Based on documentation"
 temata:
   - "Smart devices"
   - "Troubleshooting"
+  - "Wi-Fi"
 translationKey: "help.device-not-responding"
 ---
 

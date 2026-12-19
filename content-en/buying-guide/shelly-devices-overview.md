@@ -13,6 +13,9 @@ temata:
   - Energy Monitoring
   - Smart Plugs
   - Cameras
+  - Bluetooth
+  - Wi-Fi
+  - Matter
 translationKey: "buying-guide.shelly-devices-overview"
 ---
 

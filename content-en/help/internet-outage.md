@@ -8,6 +8,8 @@ stav: "Based on documentation"
 temata:
   - "Internet"
   - "Local control"
+  - "Wi-Fi"
+  - "Matter"
 translationKey: "help.internet-outage"
 ---
 

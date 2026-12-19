@@ -10,7 +10,7 @@ stav: "Based on documentation"
 sourceType: "official-docs"
 obrazek: "/assets/images/tesla-powerwall-home-assistant.png"
 obrazek_alt: "A Powerwall home battery, solar panels and grid flow displayed in Home Assistant"
-temata: ["Tesla Powerwall", "Battery", "Backup power", "Energy dashboard", "Local network"]
+temata: ["Tesla Powerwall", "Battery", "Backup power", "Energy dashboard", "Local network", "Wi-Fi"]
 related: ["integrations/tesla-fleet-home-assistant", "integrations/solaredge-home-assistant", "integrations/victron-gx-home-assistant"]
 translationKey: "integrations.tesla-powerwall-home-assistant"
 ---
