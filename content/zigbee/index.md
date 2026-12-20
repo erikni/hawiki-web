@@ -7,6 +7,10 @@ kontrola_zdroju: "2026-10-08"
 translationKey: "zigbee.index"
 ---
 
+<div class="video-embed">
+  <iframe src="https://www.youtube-nocookie.com/embed/O9fzR4SA_m0" title="Zigbee v Home Assistantu – video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
 ## Co je Zigbee a kde začít
 
 Zigbee propojuje například světla, zásuvky a senzory do vlastní bezdrátové sítě. Pro přímé připojení k Home Assistantu potřebujete podporovaný koordinátor a software, který síť spravuje. Nejdříve si ujasněte, jaké zařízení chcete ovládat a které jeho funkce potřebujete. Nákup rádia je až další krok.

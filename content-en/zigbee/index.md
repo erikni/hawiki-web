@@ -7,6 +7,10 @@ kontrola_zdroju: "2026-10-08"
 translationKey: "zigbee.index"
 ---
 
+<div class="video-embed">
+  <iframe src="https://www.youtube-nocookie.com/embed/O9fzR4SA_m0" title="Zigbee with Home Assistant – video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
 ## What is Zigbee and where to start
 
 Zigbee connects devices such as lights, sockets, and sensors into its own wireless network. To connect directly to Home Assistant, you need a supported coordinator and software to manage the network. First, clarify which devices you want to control and what functions you require. Buying a radio is a subsequent step.
