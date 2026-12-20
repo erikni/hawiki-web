@@ -604,16 +604,18 @@ def write_hubs(pages: list) -> None:
             )
         elif topic:
             by_slug = {page["slug"]: page for page in pages}
-            for slug in [topic["start"], *topic["articles"], *topic["help"]]:
+            recommended = topic.get("recommended", [topic["start"]])
+            for slug in [*recommended, *topic["articles"], *topic["help"]]:
                 if slug not in by_slug:
                     raise ValueError(f"{route}: missing curated article {slug}")
-            content += '<h2>Doporučený start</h2>' + render_cards([by_slug[topic["start"]]])
-            content += '<h2>Články a návody</h2>' + render_cards([
+            content += '<h2>' + html.escape(LOCALE["recommendedHeading"]) + '</h2>' + render_cards(
+                [by_slug[slug] for slug in recommended])
+            content += '<h2>' + html.escape(LOCALE["sectionArticlesHeading"]) + '</h2>' + render_cards([
                 page for page in pages
-                if route in page_topics(page) and page["slug"] != topic["start"]])
-            content += '<h2>Řešení problémů</h2>' + render_cards(
+                if route in page_topics(page) and page["slug"] not in recommended])
+            content += '<h2>' + html.escape(LOCALE["troubleshootingHeading"]) + '</h2>' + render_cards(
                 [by_slug[slug] for slug in topic["help"]])
-            content += '<h2>Související témata</h2>' + render_link_list([
+            content += '<h2>' + html.escape(LOCALE["relatedTopicsHeading"]) + '</h2>' + render_link_list([
                 (SEO["topics"][key]["label"], key) for key in topic["related"]])
         else:
             section_pages = [

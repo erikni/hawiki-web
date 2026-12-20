@@ -16,6 +16,9 @@
   "relatedHeading": "Related guides",
   "learningHeading": "Your step-by-step path",
   "sectionArticlesHeading": "Articles and guides",
+  "recommendedHeading": "Recommended start",
+  "troubleshootingHeading": "Troubleshooting",
+  "relatedTopicsHeading": "Related topics",
   "sourceReview": "Sources checked: ",
   "ogImageAlt": "HA wiki – Home Assistant made clear"
 }
